@@ -1,0 +1,7 @@
+La clase `Ruta` en Java representa un componente clave del sistema de carpooling al proporcionar métodos para encontrar rutas en un grafo utilizando el algoritmo de Dijkstra. El método principal de esta clase es `dijkstra`, que implementa el algoritmo de Dijkstra para encontrar las distancias mínimas desde un nodo de origen hasta todos los demás nodos en el grafo. Utiliza un heap de prioridad para seleccionar eficientemente los nodos con las distancias mínimas.
+
+La clase también incluye otros métodos importantes como `encontrarRuta`, `encontrarRutaConIntermedio` y `encontrarRutaSinIntermedio`, que permiten al usuario interactuar y obtener información sobre las rutas en el sistema de carpooling. Estos métodos utilizan el algoritmo de Dijkstra para calcular rutas y distancias mínimas.
+
+El método `construirRuta` se encarga de construir la ruta a partir de un conjunto de padres y un nodo de destino. Además, hay métodos auxiliares como `distanciaTotal` e `imprimirRuta` que calculan la distancia total de una ruta y la imprimen en la consola, respectivamente.
+
+El método principal `main` crea un grafo aleatorio, imprime sus conexiones y utiliza la clase `Ruta` para realizar la búsqueda de ruta, demostrando así la funcionalidad del algoritmo de Dijkstra en el contexto del sistema de carpooling.
