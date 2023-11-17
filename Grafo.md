@@ -1,0 +1,7 @@
+La clase `Grafo` en el código Java proporciona la implementación de un grafo no dirigido con pesos en las aristas. Su construcción se realiza a través del constructor `Grafo()`, que inicializa la estructura de datos utilizando un mapa para representar los nodos y sus conexiones con los vecinos. El método `agregarArista(int origen, int destino, int peso)` se encarga de añadir una arista al grafo, considerando la posibilidad de crear una nueva lista de vecinos para el nodo de origen.
+
+Para facilitar la creación de un grafo aleatorio, se incluye el método `generarGrafo(int numeroDeNodos)`, que establece conexiones entre nodos de manera aleatoria con una probabilidad del 10% y asigna pesos a las aristas en el rango de 1 a 10. La visualización de las conexiones se logra mediante el método `imprimirGrafo()`.
+
+La consulta del peso de una arista entre dos nodos se realiza con `obtenerPesoArista(int origen, int destino)`, retornando -1 en caso de no existir conexión. La obtención del grafo subyacente se facilita con `obtenerGrafo()`.
+
+El método `main` ejemplifica el uso de la clase, generando un grafo aleatorio con 30 nodos y mostrando sus conexiones en la consola. En conjunto, estos métodos brindan una herramienta flexible para la manipulación y análisis de grafos ponderados no dirigidos.
